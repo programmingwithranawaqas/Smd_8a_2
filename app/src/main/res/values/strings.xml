@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Smd_8a_2</string>
+    <string name="heading">Programming with Rana Waqas</string>
+    <string name="id_aap">ID AAP</string>
+    <string name="enter_your_id">Enter your ID...</string>
+    <string name="cancel">Cancel</string>
+    <string name="submit">Submit</string>
+</resources>
